@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Free CCNA 200-301 Practice Test &amp; Mock Exam (v1.1) — Why Right / Why Wrong</title>
+  <meta name="description" content="Take a 100% free CCNA 200-301 v1.1 practice test and timed mock exam with 130+ questions, infinite dynamic subnetting &amp; CLI lab, 54 flashcards, topic filters, and instant green (correct) / red (wrong) explanations for every answer option. No sign-up required." />
+  <meta name="keywords" content="free ccna practice test, ccna 200-301 mock exam, ccna quiz free, ccna exam questions, ccna subnetting practice, ccna cli commands, ccna flashcards, ccna v1.1 practice exam, cisco ccna free test" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="author" content="Dhamu" />
+  <meta name="theme-color" content="#0b5ed7" />
+
+  <!-- Replace YOUR-USERNAME and YOUR-REPO with your live GitHub Pages URL -->
+  <link rel="canonical" href="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+
+  <!-- Open Graph (WhatsApp, LinkedIn, Facebook, Discord previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CCNA 200-301 Exam Studio" />
+  <meta property="og:title" content="Free CCNA 200-301 Practice Test &amp; Mock Exam (v1.1)" />
+  <meta property="og:description" content="Practice all 6 official CCNA 200-301 domains with 130+ questions, infinite dynamic subnetting &amp; CLI questions, 54 flashcards, and instant Green (Correct) / Red (Wrong) explanations for every option." />
+  <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO/" />
+  <meta property="og:image" content="./og-cover.svg" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free CCNA 200-301 Practice Test &amp; Mock Exam (v1.1)" />
+  <meta name="twitter:description" content="100% free, no sign-up CCNA 200-301 practice tests with topic filters, CLI written labs, flashcards, and instant Why Right / Why Wrong explanations." />
+  <meta name="twitter:image" content="./og-cover.svg" />
+
+  <!-- Structured Data: Free WebApplication + FAQ Rich Snippets for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "CCNA 200-301 Exam Studio",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript",
+        "description": "Free interactive CCNA 200-301 v1.1 practice exam platform with topic filters, timed mock exams, infinite dynamic subnetting & CLI generator, 3D flashcards, and color-coded Green (correct) / Red (wrong) explanations.",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this CCNA 200-301 practice test completely free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. CCNA 200-301 Exam Studio is 100% free with no account, login, or paywall. Your progress is saved privately in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which CCNA 200-301 v1.1 exam domains are covered?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "All 6 official blueprint domains are covered: Network Fundamentals (20%), Network Access (20%), IP Connectivity (25%), IP Services (10%), Security Fundamentals (15%), and Automation and Programmability (10%)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it explain why each answer is correct or wrong?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every single option displays a detailed explanation showing in green why the correct answer is right and in red why each wrong option is incorrect, plus exam tips and CLI command references."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What types of questions are included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It includes Single Choice, Multi-Select (Choose two/three), Cisco IOS CLI written commands, interactive Matching pairs, Ordering sequences, True/False scenarios, an infinite procedural subnetting/VLSM/EUI-64 generator, and 54 active-recall flashcards."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b5ed7'/%3E%3Cpath d='M14 40v-8m8 12V20m8 24V26m8 18V16m8 28V30' stroke='%23fff' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button class="brand" id="nav-brand" type="button" aria-label="Go to dashboard">
+          <span class="brand-logo" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="22" height="22" fill="none">
+              <path d="M5 20v-4m5.5 7V9m5.5 14v-9m5.5 9V7M27 23v-7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>CCNA 200-301</strong>
+            <small>Exam Studio · v1.1</small>
+          </span>
+        </button>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <button class="nav-tab active" data-view="dashboard" type="button">Dashboard</button>
+          <button class="nav-tab" data-view="builder" type="button">Build Test</button>
+          <button class="nav-tab" data-view="flashcards" type="button">Flashcards</button>
+          <button class="nav-tab" data-view="bank" type="button">Question Bank</button>
+          <button class="nav-tab" data-view="analytics" type="button">Analytics</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <button class="icon-btn" id="btn-subnet-calc" type="button" title="Open IPv4 Subnet Calculator">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="10" y2="10"/><line x1="14" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="10" y2="14"/><line x1="14" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="16" y2="18"/></svg>
+            <span class="btn-label">Subnet Calc</span>
+          </button>
+          <button class="icon-btn" id="btn-cheatsheet" type="button" title="Open Quick Reference Cheat Sheet">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+            <span class="btn-label">Cheat Sheet</span>
+          </button>
+          <button class="icon-btn icon-only" id="btn-theme" type="button" title="Toggle Light / Dark Theme" aria-label="Toggle theme">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic Content -->
+    <main id="main-content" class="main-content" tabindex="-1"></main>
+    <noscript>
+      <section style="max-width:900px; margin:2rem auto; padding:1.5rem; font-family:sans-serif;">
+        <h1>Free CCNA 200-301 v1.1 Practice Test &amp; Mock Exam</h1>
+        <p>Please enable JavaScript to use the interactive CCNA 200-301 Exam Studio featuring 130+ questions, an infinite subnetting &amp; CLI generator, 54 flashcards, timed mock exams, and color-coded green (correct) and red (wrong) explanations for every option.</p>
+        <h2>Covered CCNA 200-301 Domains</h2>
+        <ul>
+          <li>Network Fundamentals (20%) — OSI/TCP-IP, cabling, IPv4 subnetting, VLSM, IPv6, EUI-64, wireless</li>
+          <li>Network Access (20%) — VLANs, 802.1Q trunks, CDP/LLDP, LACP/PAgP EtherChannel, Rapid PVST+, WLC</li>
+          <li>IP Connectivity (25%) — Routing table, AD, longest prefix match, static routes, OSPFv2, HSRP</li>
+          <li>IP Services (10%) — NAT/PAT, NTP, DHCP, DNS, SNMP, Syslog, SSH, QoS</li>
+          <li>Security Fundamentals (15%) — ACLs, AAA (TACACS+/RADIUS), Port Security, DHCP Snooping, DAI, WPA3</li>
+          <li>Automation &amp; Programmability (10%) — SDN, Catalyst Center, REST APIs, JSON/XML/YAML, Ansible, Puppet, Chef, Terraform</li>
+        </ul>
+      </section>
+    </noscript>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <span>© 2026 CCNA 200-301 Exam Studio · <strong>Developed by Dhamu</strong> · GitHub Pages Ready</span>
+        <span>Progress saved locally in your browser · <button class="link-btn" id="btn-shortcuts" type="button">Keyboard Shortcuts</button></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal Container -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Tool</h3>
+        <button class="icon-btn icon-only" id="modal-close" type="button" aria-label="Close modal">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- Classic script loading works on BOTH file:// and GitHub Pages (https://user.github.io/repo/) -->
+  <script src="./data/meta.js"></script>
+  <script src="./data/domain1.js"></script>
+  <script src="./data/domain2.js"></script>
+  <script src="./data/domain3.js"></script>
+  <script src="./data/domain4.js"></script>
+  <script src="./data/domain5.js"></script>
+  <script src="./data/domain6.js"></script>
+  <script src="./data/mixed-types.js"></script>
+  <script src="./data/exam-mastery.js"></script>
+  <script src="./data/flashcards.js"></script>
+  <script src="./data/generator.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

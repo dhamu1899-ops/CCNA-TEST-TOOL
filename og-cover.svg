@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b192c"/>
+      <stop offset="55%" stop-color="#0d2b5c"/>
+      <stop offset="100%" stop-color="#0b5ed7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="72" y="72" width="330" height="44" rx="22" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.28)"/>
+  <text x="96" y="101" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="1.2">100% FREE · CCNA 200-301 v1.1</text>
+  <text x="72" y="210" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="800">CCNA 200-301</text>
+  <text x="72" y="290" fill="#7dd3fc" font-family="Segoe UI, Arial, sans-serif" font-size="60" font-weight="800">Free Practice Exam Studio</text>
+  <text x="72" y="362" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="27">130+ Exam Questions · Infinite Subnetting &amp; CLI Lab · 54 Flashcards</text>
+  <text x="72" y="406" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="24">Instant Green (Correct) &amp; Red (Wrong) Explanations for Every Option</text>
+  <g transform="translate(72,468)">
+    <rect width="190" height="58" rx="12" fill="#16a34a"/>
+    <text x="95" y="37" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">✓ Why Correct</text>
+    <rect x="210" width="180" height="58" rx="12" fill="#dc2626"/>
+    <text x="300" y="37" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">✗ Why Wrong</text>
+    <rect x="410" width="240" height="58" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.35)"/>
+    <text x="530" y="37" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">No Sign-Up · Free</text>
+  </g>
+</svg>
